@@ -1,4 +1,4 @@
-# Data Quality — events (10,073 rows)
+# Data Quality — events (10,029 rows)
 
 | expectation                   | column   | critical   | result   |   unexpected_pct |
 |:------------------------------|:---------|:-----------|:---------|-----------------:|
