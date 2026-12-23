@@ -1,17 +1,17 @@
 # Pipeline Status
 
-_Auto-generated 2026-12-23 12:51 UTC by the scheduled job._
+_Auto-generated 2026-12-23 22:23 UTC by the scheduled job._
 
 | | |
 |---|---|
-| Events in catalog | **10,818** |
+| Events in catalog | **10,908** |
 | Catalog span | 2026-11-23 → 2026-12-23 |
-| Scored | 10,649 |
-| Flagged for review | **594** (5.6%) |
+| Scored | 10,742 |
+| Flagged for review | **663** (6.2%) |
 
 ## Model (magnitude estimation, temporal test)
 | MAE | RMSE | R² | 90% PI coverage (raw → conformal) |
 |---|---|---|---|
-| 0.280 | 0.376 | 0.891 | 74% → 86% |
+| 0.286 | 0.377 | 0.889 | 77% → 86% |
 
 See `reports/drift_report.html` for the latest feature-drift check.
